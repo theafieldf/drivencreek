@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void product_range() {
-    int acc = 1;
-    for (int i = 1; i <= 5; ++i) acc *= i;
-    (void)acc;
-}
-
 void merge_text() {
     std::string a = "quiet";
     std::string b = "stone";
@@ -24,22 +18,14 @@ void center_digit() {
     (void)center;
 }
 
-void absolute_diff() {
-    int a = 41, b = 90;
-    int diff = (a > b) ? (a - b) : (b - a);
-    (void)diff;
-}
-
 extern "C" int vivid_meadow();
-extern "C" void radiant_canyon();
-extern "C" void brisk_quartz();
+extern "C" void ivory_crescent();
+extern "C" void clever_fjord();
 
 int main() {
-    product_range();
     merge_text();
     center_digit();
-    absolute_diff();
-    radiant_canyon();
-    brisk_quartz();
+    ivory_crescent();
+    clever_fjord();
     return vivid_meadow();
 }
