@@ -18,14 +18,28 @@ void center_digit() {
     (void)center;
 }
 
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}
+
 extern "C" int vivid_meadow();
-extern "C" void ivory_crescent();
-extern "C" void clever_fjord();
+extern "C" void lunar_ember();
+extern "C" void golden_kite();
 
 int main() {
     merge_text();
     center_digit();
-    ivory_crescent();
-    clever_fjord();
+    product_range();
+    absolute_diff();
+    lunar_ember();
+    golden_kite();
     return vivid_meadow();
 }
